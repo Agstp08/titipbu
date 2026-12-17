@@ -1,0 +1,1 @@
+{"name":"titipbu","version":"0.1.0","description":"TitipBu No App for Ibu - OpenClaw voice-note consignment for ibu PKK village shops","scripts":{"test":"node --test","demo":"node src/cli.js demo"},"license":"MIT"}
